@@ -1,0 +1,15 @@
+{
+  "name": "rutas-logisticas-server",
+  "version": "1.0.0",
+  "description": "Api que genera terrenos y calcula rutas con dijkstra y a*",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
